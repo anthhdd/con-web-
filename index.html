@@ -21,6 +21,13 @@
     .toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}.search{display:flex;align-items:center;gap:10px;background:#11131c;border:1px solid var(--line);border-radius:10px;padding:0 14px;width:min(380px,100%);height:44px;color:#85889a}.search input{width:100%;background:none;border:0;outline:0;color:white;font-size:13px}.search input::placeholder{color:#777b8d}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#11131c;color:#aeb0bf;padding:9px 13px;border-radius:8px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:#6d28d92c;color:#e8ddff;border-color:#8b5cf688}
     .empty{border:1px dashed #ffffff25;background:linear-gradient(140deg,#121421,#0d0e15);border-radius:16px;padding:54px 20px;text-align:center}.empty-icon{width:55px;height:55px;margin:0 auto 17px;border-radius:17px;background:#8b5cf622;border:1px solid #a78bfa44;display:grid;place-items:center;color:#c4b5fd}.empty h3{font:600 19px 'Space Grotesk',sans-serif;margin:0 0 8px}.empty p{color:var(--muted);font-size:13px;margin:0 auto 18px;max-width:420px;line-height:1.6}
     .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:42px 0}.category{min-height:126px;padding:19px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#151725,#0f1018);position:relative;overflow:hidden;transition:.2s}.category:hover{transform:translateY(-3px);border-color:#8b5cf666}.category:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-25px;top:-35px;background:var(--glow,#8b5cf6);filter:blur(42px);opacity:.2}.cat-icon{font-size:21px;margin-bottom:15px}.category strong{display:block;font:600 14px 'Space Grotesk',sans-serif}.category span{font-size:11px;color:var(--muted)}
+.game-card{display:grid;grid-template-columns:92px minmax(0,1fr) auto;align-items:center;gap:20px;padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#151725,#0f1018);margin:0 0 42px;transition:.2s}
+.game-card:hover{border-color:#8b5cf688;transform:translateY(-2px)}
+.game-icon{width:92px;height:92px;object-fit:cover;border-radius:12px;border:1px solid #ffffff20;background:#0b0c12}
+.game-info h3{font:700 21px 'Space Grotesk',sans-serif;margin:0 0 5px}.game-info p{margin:0 0 13px;color:var(--muted);font-size:13px}
+.game-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.new-tag{font-size:10px;font-weight:800;letter-spacing:1px;color:#a8f3d9;background:#12352d;border:1px solid #23604c;padding:5px 8px;border-radius:20px}
+.uptime{min-width:170px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#0b0d14;text-align:right}.uptime-label{display:block;color:var(--muted);font-size:9px;letter-spacing:1.4px;font-weight:800}.uptime-value{display:block;margin-top:5px;color:#c4b5fd;font:600 14px 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}
+@media(max-width:650px){.game-card{grid-template-columns:68px minmax(0,1fr);gap:13px}.game-icon{width:68px;height:68px}.game-info h3{font-size:18px}.uptime{grid-column:1/-1;text-align:left;display:flex;align-items:center;justify-content:space-between}.uptime-value{margin:0}}
     .info-strip{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:23px 25px;border:1px solid var(--line);border-radius:14px;background:#10121a;margin:35px 0 60px}.info-strip strong{font:600 16px 'Space Grotesk',sans-serif}.info-strip p{color:var(--muted);font-size:12px;margin:5px 0 0}.info-badge{white-space:nowrap;color:#c4b5fd;border:1px solid #8b5cf655;background:#8b5cf61a;padding:8px 11px;border-radius:8px;font-size:10px}
     footer{border-top:1px solid var(--line);padding:24px 0 34px;color:#777b8d;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-brand{color:#d8d8e2;font-weight:700}
     @media(max-width:760px){.shell{width:min(100% - 28px,1200px)}.topbar{height:66px}.nav,.status{display:none}.menu-btn{display:block}.hero{min-height:490px;margin-top:16px}.hero-content{padding:76px 25px 65px}h1{letter-spacing:-2.7px}.hero p{font-size:14px}.hero-foot{font-size:8px}.section-head{align-items:start;flex-direction:column}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.categories{grid-template-columns:repeat(2,1fr);margin:30px 0}.info-strip{align-items:flex-start;flex-direction:column}.empty{padding:42px 18px}}
@@ -50,7 +57,7 @@
         <span class="eyebrow"><i class="spark"></i> YOUR GAMING HUB</span>
         <h1>Find <span class="gradient">Condo</span><br>Games.</h1>
         <p>Discover active condo games 24/7 and find new communities to play with. Explore at your own pace and find your next favorite place.</p>
-        <div class="actions"><a class="btn btn-primary" href="#explorar">Explore Games <span>↗</span></a><a class="btn btn-ghost" href="#categorias">Learn More</a></div>
+        <div class="actions"><a class="btn btn-primary" href="#explorar">Explore Games <span>↗</span></a><a class="btn btn-ghost" href="#explorar">Learn More</a></div>
       </div>
       <span class="hero-foot">DISCOVER · CONNECT · PLAY</span>
     </section>
@@ -60,7 +67,7 @@
         <label class="search"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games or communities..." aria-label="Search games or communities"></label>
         <div class="filters" aria-label="Filtros"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="popular">Popular</button><button class="filter" data-filter="new">New</button></div>
       </div>
-      <div class="empty" id="emptyState"><div class="empty-icon">✦</div><h3>Your next game starts here</h3><p>We are getting the community directory ready. Soon you will be able to explore games, check activity, and find your next adventure.</p><a class="btn btn-ghost" href="#categorias">Explore games</a></div>
+      <article class="game-card" id="sword-fight"><img class="game-icon" src="./images.png" alt="Sword Fight game icon"><div class="game-info"><h3>Sword Fight</h3><p>new upload!</p><div class="game-meta"><span class="new-tag">NEW</span><a class="btn btn-primary" href="https://www.roblox.com/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=77464649093912237287342494871500" target="_blank" rel="noopener noreferrer">Play Now <span>↗</span></a></div></div><div class="uptime"><span class="uptime-label">UPTIME</span><span class="uptime-value" id="gameUptime">Calculating...</span></div></article>
     </section>
     <section class="info-strip" id="acerca"><div><strong>Everything you are looking for, in one place.</strong><p>Find Condo Games brings links and updates together to help you discover gaming communities.</p></div><span class="info-badge">MORE UPDATES SOON</span></section>
   </main>
@@ -71,12 +78,24 @@
     if (localStorage.getItem('fcg-age-confirmed') === 'yes') ageGate.remove();
     document.getElementById('ageYes').addEventListener('click', () => { localStorage.setItem('fcg-age-confirmed', 'yes'); ageGate.remove(); });
     document.getElementById('ageNo').addEventListener('click', () => { document.querySelector('.age-card').innerHTML = '<div class="age-symbol">18+</div><h2>Access Denied</h2><p>You must be at least 18 years old to access this website.</p>'; });
+    const publishedAt = new Date('2026-11-27T00:00:00Z');
+    const uptimeElement = document.getElementById('gameUptime');
+    const updateUptime = () => {
+      const elapsed = Math.max(0, Math.floor((Date.now() - publishedAt.getTime()) / 1000));
+      const days = Math.floor(elapsed / 86400);
+      const hours = Math.floor((elapsed % 86400) / 3600);
+      const minutes = Math.floor((elapsed % 3600) / 60);
+      const seconds = elapsed % 60;
+      uptimeElement.textContent = days + 'd ' + String(hours).padStart(2,'0') + ':' + String(minutes).padStart(2,'0') + ':' + String(seconds).padStart(2,'0');
+    };
+    updateUptime();
+    setInterval(updateUptime, 1000);
     const search = document.getElementById('gameSearch');
-    const empty = document.getElementById('emptyState');
+    const gameCard = document.getElementById('sword-fight');
     search.addEventListener('input', () => {
       const term = search.value.trim();
-      empty.querySelector('h3').textContent = term ? 'Todavía no hay resultados para «' + term.replace(/[<>]/g,'') + '»' : 'Your next game starts here';
-      empty.querySelector('p').textContent = term ? 'The directory is still being prepared. Check back soon to find communities related to your search.' : 'We are getting the community directory ready. Soon you will be able to explore games, check activity, and find your next adventure.';
+      gameCard.style.display = !term || 'sword fight'.includes(term.toLowerCase()) ? 'grid' : 'none';
+
     });
     document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
       document.querySelectorAll('.filter').forEach(item => item.classList.remove('active'));
