@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a0f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="Find Condo Games: discover active condo games and communities 24/7.">
   <title>Find Condo Games — Discover Condo Games</title>
   <style>
@@ -29,7 +30,7 @@
 .uptime{min-width:170px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#0b0d14;text-align:right}.uptime-label{display:block;color:var(--muted);font-size:9px;letter-spacing:1.4px;font-weight:800}.uptime-value{display:block;margin-top:5px;color:#c4b5fd;font:600 14px 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}
 @media(max-width:650px){.game-card{grid-template-columns:68px minmax(0,1fr);gap:13px}.game-icon{width:68px;height:68px}.game-info h3{font-size:18px}.uptime{grid-column:1/-1;text-align:left;display:flex;align-items:center;justify-content:space-between}.uptime-value{margin:0}}
     .info-strip{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:23px 25px;border:1px solid var(--line);border-radius:14px;background:#10121a;margin:35px 0 60px}.info-strip strong{font:600 16px 'Space Grotesk',sans-serif}.info-strip p{color:var(--muted);font-size:12px;margin:5px 0 0}.info-badge{white-space:nowrap;color:#c4b5fd;border:1px solid #8b5cf655;background:#8b5cf61a;padding:8px 11px;border-radius:8px;font-size:10px}
-    footer{border-top:1px solid var(--line);padding:24px 0 34px;color:#777b8d;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-brand{color:#d8d8e2;font-weight:700}
+    footer{border-top:1px solid var(--line);padding:24px 0 34px;color:#777b8d;font-size:11px}.footer-links{display:flex;gap:15px;flex-wrap:wrap}.footer-links a:hover{color:#c4b5fd}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-brand{color:#d8d8e2;font-weight:700}
     @media(max-width:760px){.shell{width:min(100% - 28px,1200px)}.topbar{height:66px}.nav,.status{display:none}.menu-btn{display:block}.hero{min-height:490px;margin-top:16px}.hero-content{padding:76px 25px 65px}h1{letter-spacing:-2.7px}.hero p{font-size:14px}.hero-foot{font-size:8px}.section-head{align-items:start;flex-direction:column}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.categories{grid-template-columns:repeat(2,1fr);margin:30px 0}.info-strip{align-items:flex-start;flex-direction:column}.empty{padding:42px 18px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
   </style>
@@ -67,11 +68,11 @@
         <label class="search"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games or communities..." aria-label="Search games or communities"></label>
         <div class="filters" aria-label="Filtros"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="popular">Popular</button><button class="filter" data-filter="new">New</button></div>
       </div>
-      <article class="game-card" id="sword-fight"><img class="game-icon" src="./images.png" alt="Sword Fight game icon"><div class="game-info"><h3>Sword Fight</h3><p>new upload!</p><div class="game-meta"><span class="new-tag">NEW</span><a class="btn btn-primary" href="https://roblox.com.sy/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=77464649093912237287342494871500" target="_blank" rel="noopener noreferrer">Play Now <span>↗</span></a></div></div><div class="uptime"><span class="uptime-label">UPTIME</span><span class="uptime-value" id="gameUptime">Calculating...</span></div></article>
+      <article class="game-card" id="sword-fight"><img class="game-icon" src="./images.png" alt="Sword Fight game icon"><div class="game-info"><h3>Sword Fight</h3><p>new upload!</p><div class="game-meta"><span class="new-tag">NEW</span><a class="btn btn-primary" href="https://www.roblox.com/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=77464649093912237287342494871500" target="_blank" rel="noopener noreferrer">Play Now <span>↗</span></a></div></div><div class="uptime"><span class="uptime-label">UPTIME</span><span class="uptime-value" id="gameUptime">Calculating...</span></div></article>
     </section>
     <section class="info-strip" id="acerca"><div><strong>Everything you are looking for, in one place.</strong><p>Find Condo Games brings links and updates together to help you discover gaming communities.</p></div><span class="info-badge">MORE UPDATES SOON</span></section>
   </main>
-  <footer><div class="shell footer-inner"><span class="footer-brand">✦ Find Condo Games</span><span>A place to discover gaming communities.</span><span>© <span id="year"></span> Find Condo Games</span></div></footer>
+  <footer><div class="shell footer-inner"><span class="footer-brand">✦ Find Condo Games</span><span>A place to discover gaming communities.</span><nav class="footer-links" aria-label="Legal"><a href="https://anthhdd.github.io/con-web-/privacy-policy/">Privacy</a><a href="https://anthhdd.github.io/con-web-/terms/">Terms</a><a href="https://anthhdd.github.io/con-web-/cookies/">Cookies</a><a href="https://anthhdd.github.io/con-web-/safety/">Safety</a><a href="https://anthhdd.github.io/con-web-/contact/">Contact</a></nav><span>© <span id="year"></span> Find Condo Games</span></div></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     const ageGate = document.getElementById('ageGate');
