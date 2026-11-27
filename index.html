@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a0f">
-  <meta name="description" content="Find Condo Games: descubre y encuentra juegos condo activos 24/7.">
-  <title>Find Condo Games — Descubre juegos condo</title>
+  <meta name="description" content="Find Condo Games: discover active condo games and communities 24/7.">
+  <title>Find Condo Games — Discover Condo Games</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
     :root{color-scheme:dark;--bg:#090a0f;--panel:#11131c;--muted:#9295a7;--line:rgba(255,255,255,.09);--violet:#8b5cf6;--cyan:#5eead4}
@@ -26,52 +26,57 @@
     @media(max-width:760px){.shell{width:min(100% - 28px,1200px)}.topbar{height:66px}.nav,.status{display:none}.menu-btn{display:block}.hero{min-height:490px;margin-top:16px}.hero-content{padding:76px 25px 65px}h1{letter-spacing:-2.7px}.hero p{font-size:14px}.hero-foot{font-size:8px}.section-head{align-items:start;flex-direction:column}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.categories{grid-template-columns:repeat(2,1fr);margin:30px 0}.info-strip{align-items:flex-start;flex-direction:column}.empty{padding:42px 18px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
   </style>
-</head>
+<style>
+.age-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:rgba(5,6,12,.88);backdrop-filter:blur(14px)}
+.age-card{width:min(460px,100%);padding:34px;border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,#171827,#0d0e16);box-shadow:0 24px 90px #000b;text-align:center}
+.age-symbol{width:58px;height:58px;margin:0 auto 20px;display:grid;place-items:center;border-radius:18px;background:#8b5cf622;border:1px solid #a78bfa55;color:#c4b5fd;font:700 22px 'Space Grotesk',sans-serif}
+.age-card h2{font:700 27px 'Space Grotesk',sans-serif;margin:0 0 12px}.age-card p{color:#b9bbca;font-size:14px;line-height:1.7;margin:0 0 24px}
+.age-actions{display:grid;gap:10px}.age-actions button{width:100%;padding:14px;border-radius:10px;border:1px solid transparent;font-weight:700;cursor:pointer;color:white}
+.age-yes{background:linear-gradient(110deg,#8b5cf6,#6d28d9)}.age-no{background:#ffffff0b;border-color:#ffffff30!important}.age-note{display:block;color:#777b8d;font-size:10px;margin-top:17px}
+</style></head>
 <body>
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+<div class="age-card"><div class="age-symbol">18+</div><h2 id="ageTitle">Age Verification</h2>
+<p>This website is intended for adults only. Please confirm that you are at least 18 years old to continue.</p>
+<div class="age-actions"><button class="age-yes" id="ageYes">Yes, I am 18 or older</button><button class="age-no" id="ageNo">No, I am under 18</button></div>
+<span class="age-note">By continuing, you confirm that you meet the age requirement.</span></div></div>
   <header class="shell topbar">
-    <a class="brand" href="#" aria-label="Find Condo Games inicio"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5 11 7-11 7V5Z"/></svg></span>find condo games</a>
-    <nav class="nav"><a href="#explorar">Explorar</a><a href="#categorias">Categorías</a><a href="#acerca">Acerca de</a></nav>
-    <div class="right-nav"><span class="status">● DIRECTORIO EN CRECIMIENTO</span><button class="menu-btn" aria-label="Abrir menú" onclick="document.querySelector('.nav').classList.toggle('show')">☰</button></div>
+    <a class="brand" href="#" aria-label="Find Condo Games home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5 11 7-11 7V5Z"/></svg></span>find condo games</a>
   </header>
   <main class="shell">
     <section class="hero" aria-label="Presentación">
       <video autoplay muted loop playsinline poster="" aria-hidden="true"><source src="./video-proxy.mp4" type="video/mp4"></video>
       <div class="hero-content">
-        <span class="eyebrow"><i class="spark"></i> TU PUNTO DE ENCUENTRO</span>
+        <span class="eyebrow"><i class="spark"></i> YOUR GAMING HUB</span>
         <h1>Find <span class="gradient">Condo</span><br>Games.</h1>
-        <p>Encuentra juegos condo activos 24/7 y descubre nuevas comunidades para jugar. Explora a tu ritmo y encuentra tu próximo lugar favorito.</p>
-        <div class="actions"><a class="btn btn-primary" href="#explorar">Explorar juegos <span>↗</span></a><a class="btn btn-ghost" href="#categorias">Ver categorías</a></div>
+        <p>Discover active condo games 24/7 and find new communities to play with. Explore at your own pace and find your next favorite place.</p>
+        <div class="actions"><a class="btn btn-primary" href="#explorar">Explore Games <span>↗</span></a><a class="btn btn-ghost" href="#categorias">Learn More</a></div>
       </div>
-      <span class="hero-foot">DESCUBRE · CONECTA · JUEGA</span>
+      <span class="hero-foot">DISCOVER · CONNECT · PLAY</span>
     </section>
     <section id="explorar">
-      <div class="section-head"><div><div class="kicker">Descubre algo nuevo</div><h2>Explora juegos</h2></div><p>Un solo sitio. Nuevos mundos por descubrir.</p></div>
+      <div class="section-head"><div><div class="kicker">DISCOVER SOMETHING NEW</div><h2>Explora juegos</h2></div><p>One place. New worlds to discover.</p></div>
       <div class="toolbar">
-        <label class="search"><span>⌕</span><input id="gameSearch" type="search" placeholder="Buscar juegos o comunidades..." aria-label="Buscar juegos o comunidades"></label>
-        <div class="filters" aria-label="Filtros"><button class="filter active" data-filter="all">Todo</button><button class="filter" data-filter="popular">Populares</button><button class="filter" data-filter="new">Nuevos</button></div>
+        <label class="search"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games or communities..." aria-label="Search games or communities"></label>
+        <div class="filters" aria-label="Filtros"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="popular">Popular</button><button class="filter" data-filter="new">New</button></div>
       </div>
-      <div class="empty" id="emptyState"><div class="empty-icon">✦</div><h3>Tu próxima partida empieza aquí</h3><p>Estamos preparando el directorio de comunidades. Muy pronto podrás explorar juegos, consultar su actividad y encontrar tu siguiente aventura.</p><a class="btn btn-ghost" href="#categorias">Mientras tanto, explora categorías</a></div>
+      <div class="empty" id="emptyState"><div class="empty-icon">✦</div><h3>Your next game starts here</h3><p>We are getting the community directory ready. Soon you will be able to explore games, check activity, and find your next adventure.</p><a class="btn btn-ghost" href="#categorias">Explore games</a></div>
     </section>
-    <section id="categorias">
-      <div class="section-head" style="margin-top:48px"><div><div class="kicker">Encuentra tu estilo</div><h2>Explora por categoría</h2></div><p>Elige por dónde quieres empezar.</p></div>
-      <div class="categories">
-        <a class="category" href="#explorar" style="--glow:#8b5cf6"><div class="cat-icon">🎮</div><strong>Juegos destacados</strong><span>Descubre experiencias</span></a>
-        <a class="category" href="#explorar" style="--glow:#22d3ee"><div class="cat-icon">⚡</div><strong>Activos ahora</strong><span>Comunidades en movimiento</span></a>
-        <a class="category" href="#explorar" style="--glow:#f472b6"><div class="cat-icon">🌐</div><strong>Nuevas comunidades</strong><span>Conoce nuevos espacios</span></a>
-        <a class="category" href="#explorar" style="--glow:#34d399"><div class="cat-icon">✨</div><strong>Para descubrir</strong><span>Encuentra tu próximo juego</span></a>
-      </div>
-    </section>
-    <section class="info-strip" id="acerca"><div><strong>Todo lo que buscas, en un mismo lugar.</strong><p>Find Condo Games reúne enlaces y novedades para ayudarte a descubrir comunidades de juego.</p></div><span class="info-badge">MÁS NOVEDADES PRONTO</span></section>
+    <section class="info-strip" id="acerca"><div><strong>Everything you are looking for, in one place.</strong><p>Find Condo Games brings links and updates together to help you discover gaming communities.</p></div><span class="info-badge">MORE UPDATES SOON</span></section>
   </main>
-  <footer><div class="shell footer-inner"><span class="footer-brand">✦ Find Condo Games</span><span>Un proyecto para descubrir comunidades de juego.</span><span>© <span id="year"></span> Find Condo Games</span></div></footer>
+  <footer><div class="shell footer-inner"><span class="footer-brand">✦ Find Condo Games</span><span>A place to discover gaming communities.</span><span>© <span id="year"></span> Find Condo Games</span></div></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    const ageGate = document.getElementById('ageGate');
+    if (localStorage.getItem('fcg-age-confirmed') === 'yes') ageGate.remove();
+    document.getElementById('ageYes').addEventListener('click', () => { localStorage.setItem('fcg-age-confirmed', 'yes'); ageGate.remove(); });
+    document.getElementById('ageNo').addEventListener('click', () => { document.querySelector('.age-card').innerHTML = '<div class="age-symbol">18+</div><h2>Access Denied</h2><p>You must be at least 18 years old to access this website.</p>'; });
     const search = document.getElementById('gameSearch');
     const empty = document.getElementById('emptyState');
     search.addEventListener('input', () => {
       const term = search.value.trim();
-      empty.querySelector('h3').textContent = term ? 'Todavía no hay resultados para «' + term.replace(/[<>]/g,'') + '»' : 'Tu próxima partida empieza aquí';
-      empty.querySelector('p').textContent = term ? 'El directorio aún se está preparando. Vuelve pronto para encontrar comunidades relacionadas con tu búsqueda.' : 'Estamos preparando el directorio de comunidades. Muy pronto podrás explorar juegos, consultar su actividad y encontrar tu siguiente aventura.';
+      empty.querySelector('h3').textContent = term ? 'Todavía no hay resultados para «' + term.replace(/[<>]/g,'') + '»' : 'Your next game starts here';
+      empty.querySelector('p').textContent = term ? 'The directory is still being prepared. Check back soon to find communities related to your search.' : 'We are getting the community directory ready. Soon you will be able to explore games, check activity, and find your next adventure.';
     });
     document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
       document.querySelectorAll('.filter').forEach(item => item.classList.remove('active'));
