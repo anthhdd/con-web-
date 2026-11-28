@@ -33,6 +33,12 @@
     footer{border-top:1px solid var(--line);padding:24px 0 34px;color:#777b8d;font-size:11px}.footer-links{display:flex;gap:15px;flex-wrap:wrap}.footer-links a:hover{color:#c4b5fd}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-brand{color:#d8d8e2;font-weight:700}
     @media(max-width:760px){.shell{width:min(100% - 28px,1200px)}.topbar{height:66px}.nav,.status{display:none}.menu-btn{display:block}.hero{min-height:490px;margin-top:16px}.hero-content{padding:76px 25px 65px}h1{letter-spacing:-2.7px}.hero p{font-size:14px}.hero-foot{font-size:8px}.section-head{align-items:start;flex-direction:column}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.categories{grid-template-columns:repeat(2,1fr);margin:30px 0}.info-strip{align-items:flex-start;flex-direction:column}.empty{padding:42px 18px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+    .join-banner{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:12px 20px;background:linear-gradient(100deg,#24164a,#17233d);border-bottom:1px solid #a78bfa55;text-align:center}
+    .join-banner p{margin:0;color:#e8e4f5;font-size:13px;line-height:1.5}.join-banner strong{color:#fff}
+    .join-banner a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 15px;border-radius:9px;background:linear-gradient(110deg,#8b5cf6,#6d28d9);color:#fff;font-size:12px;font-weight:800;white-space:nowrap;box-shadow:0 5px 18px #7c3aed44;transition:transform .2s,box-shadow .2s}
+    .join-banner a:hover{transform:translateY(-2px);box-shadow:0 8px 24px #7c3aed66}
+    @media(max-width:600px){.join-banner{gap:9px;padding:12px 14px}.join-banner p{font-size:12px}.join-banner a{padding:8px 12px}}
+
   </style>
 <style>
 .age-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:rgba(5,6,12,.88);backdrop-filter:blur(14px)}
@@ -43,6 +49,11 @@
 .age-yes{background:linear-gradient(110deg,#8b5cf6,#6d28d9)}.age-no{background:#ffffff0b;border-color:#ffffff30!important}.age-note{display:block;color:#777b8d;font-size:10px;margin-top:17px}
 </style></head>
 <body>
+<div class="join-banner" role="region" aria-label="Join my Discord community">
+  <p><strong>Looking for people to play Condo with?</strong> Join my profile and let's play together!</p>
+  <a href="https://discord.com/channels/1575982352906068030/1575983552292593775" target="_blank" rel="noopener noreferrer">Join Now <span aria-hidden="true">↗</span></a>
+</div>
+
 <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
 <div class="age-card"><div class="age-symbol">18+</div><h2 id="ageTitle">Age Verification</h2>
 <p>This website is intended for adults only. Please confirm that you are at least 18 years old to continue.</p>
